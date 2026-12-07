@@ -77,5 +77,30 @@
     "goal_met": true,
     "scoring_rule": "run-1-ride-half-v1",
     "goal_met_at": "2026-11-27T22:18:42-03:00"
+  },
+  {
+    "week": 4,
+    "start": "2026-11-28",
+    "end": "2026-12-04",
+    "title_en": null,
+    "title_pt": null,
+    "story": {},
+    "activities": 2,
+    "total_km": 25.3,
+    "km_by_type": {
+      "run": 25.3
+    },
+    "seconds": 10111,
+    "elevation_m": 456,
+    "calories": 2366,
+    "updated": "2026-12-06 22:41",
+    "credited_km": 25.3,
+    "credited_km_by_type": {
+      "run": 25.3,
+      "ride": 0.0
+    },
+    "goal_km": 52,
+    "goal_met": false,
+    "scoring_rule": "run-1-ride-half-v1"
   }
 ]
